@@ -1,4 +1,2 @@
-# Hello
-first try
-here we goooo
-Dang
+##Projects
+-practiced creating a branch and opening a pull request.
